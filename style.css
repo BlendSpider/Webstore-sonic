@@ -1,0 +1,30 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{
+background:radial-gradient(circle at top,#0a1a3a,#020512);
+color:#fff;text-align:center
+}
+.stars{
+position:fixed;width:100%;height:100%;
+background:url('https://raw.githubusercontent.com/VincentGarreau/particles.js/master/demo/img/stars.png');
+animation:move 200s linear infinite;z-index:-1
+}
+@keyframes move{from{background-position:0 0}to{background-position:-10000px 5000px}}
+header{padding:60px 20px}
+.logo{width:130px;animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.ign{display:flex;justify-content:center;gap:10px;margin-bottom:40px}
+.ign input{padding:14px;border-radius:12px;border:none}
+.ign button{padding:14px 20px;border:none;border-radius:12px;background:#1e90ff;color:#fff}
+section{padding:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:25px}
+.card{
+padding:30px;border-radius:18px;
+background:linear-gradient(145deg,#0f2b5a,#08162e);
+box-shadow:0 20px 40px rgba(0,0,0,.5);
+transition:.4s;transform-style:preserve-3d
+}
+.card:hover{transform:rotateX(10deg) rotateY(-10deg) scale(1.05);
+box-shadow:0 30px 60px rgba(30,144,255,.6)}
+.card span{display:block;margin-top:12px;color:#6cb6ff;font-weight:600}
+.upi img{width:220px;margin:20px;border-radius:12px}
+footer{padding:30px;background:#020512}
